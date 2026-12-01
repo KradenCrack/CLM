@@ -46,7 +46,8 @@
   .niebla.n1{top:52%;animation:deriva 26s linear infinite}
   .niebla.n2{top:63%;opacity:.4;animation:deriva 34s linear infinite reverse}
   @keyframes deriva{from{transform:translateX(-12%)}to{transform:translateX(12%)}}
-  .portada .texto{position:relative;z-index:2;padding:16vh 8vw 0;max-width:640px}
+  .portada .texto{position:relative;z-index:2;padding:14vh 8vw 0;max-width:900px}
+  @media (min-width:700px){.portada h1{font-size:clamp(3rem,9vw,5.6rem)}}
   .portada .caps{opacity:0;animation:aparecer 1.6s .3s forwards}
   .portada h1{font-size:clamp(3rem,14vw,6rem);margin-top:1.4rem}
   .portada h1 span{display:block;opacity:0;filter:blur(6px);transform:translateY(.2em);animation:nitido 1.8s cubic-bezier(.2,.7,.2,1) forwards}
